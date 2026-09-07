@@ -79,6 +79,7 @@ Client's protfolio <br>
 https://github.com/1mTojii/Portfolio-for-a-customer <br>
 
 Tojii's Lab (WORK IN PROGRESS) <br>
+https://github.com/1mTojii/Tojii-s-Lab
 
 Streaks
 -
