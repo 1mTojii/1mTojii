@@ -17,6 +17,17 @@
 
 These are my personal projects, plus a record of my education. The exam deliveries are school material, so they are not public. I only list the courses and grades here.
 
+## Projects
+
+| Project | What it is |
+|---|---|
+| [BlueTeam-tools](https://github.com/1mTojii/BlueTeam-tools) | My blue team tool portfolio |
+| [RedTeam-tools](https://github.com/1mTojii/RedTeam-tools) | My red team tool portfolio |
+| [Portfolio-for-HageSan](https://github.com/1mTojii/Portfolio-for-HageSan) | Portfolio site I built for a client |
+| [Tojii's Lab](https://github.com/1mTojii/Tojii-s-Lab) | Home security lab (work in progress) |
+
+> If you spot something wrong, unlawful or badly coded, please open an issue so I can fix it :) Everything here is for educational purposes.
+
 ## Education
 
 **Bachelor in Cybersecurity**, Kristiania University of Applied Sciences
@@ -61,25 +72,7 @@ These are my personal projects, plus a record of my education. The exam deliveri
 
 In progress.
 
-Projects
--
-
-Note: If you spot something wrong, unlawful or bad coded plz notify me so i can fix it :). Everything here is for educational purposes
-
-Blue team tool portfolio <br>
-https://github.com/1mTojii/BlueTeam-tools <br>
-
-Red team tool portfolio <br>
-https://github.com/1mTojii/RedTeam-tools <br>
-
-Client's portfolio <br>
-https://github.com/1mTojii/Portfolio-for-HageSan <br>
-
-Tojii's Lab (WORK IN PROGRESS) <br>
-https://github.com/1mTojii/Tojii-s-Lab
-
-Streaks
--
+## Streaks and stats
 
 <!-- Streak stats, different project/infra -->
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=1mTojii&theme=tokyonight)
