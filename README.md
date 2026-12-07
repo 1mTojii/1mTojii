@@ -13,40 +13,53 @@
 </a>
 </p>
 
-Projects/ Education <br>
--
-These are my personal projects, plus a record of my education. <br>
-The exam deliveries are school material, so they are not public. I only list the courses and grades here. <br>
+## About this profile
 
-Education <br>  
--
-Bachelor in Cybersecurity - Kristiania University of Applied Sciences
+These are my personal projects, plus a record of my education. The exam deliveries are school material, so they are not public. I only list the courses and grades here.
 
---Year 1 semester 1-- <br>
-Creative Web Project - PRO105 / Passed <br>
-Introduction to programming - PGR102 / Passed <br>
-Databases - DB1102 / Passed <br>
-Digital Technologies - TK1104 / Passed <br>
+## Education
 
---Year 1 semester 2-- <br>
-Ethics and community responsibility - ESB1100 / Grade: C <br>
-Ethics and community responsibility - ESB1100 / Retake / Grade: B <br>
-Information security - TK2100 / Passed <br>
-Object-oriented programming - PGR112 / Passed <br>
+**Bachelor in Cybersecurity**, Kristiania University of Applied Sciences
 
---Year 2 semester 1-- <br>
-Ethical Hacking - ETH2100 / Grade: A <br>
-Cyberdefence - CYB2100 / Grade: A <br>
-SKY2100 / Grade: C / Update incoming <br>
+### Year 1, semester 1
 
---Year 2 semester 2-- <br>
-It project management - BU5300 / Grade: B <br>
-Programming in C for Linux - PG3401 / Grade: B <br>
-Algorithms and Data Structures - PG4200 / Grade: C / Update incoming <br>
-Algorithms and Data Structures - Retake - PG4200 / Grade: A <br>
-Python Programming - PGR107 / Grade: A <br>
+| Course | Code | Result |
+|---|---|---|
+| Creative Web Project | PRO105 | Passed |
+| Introduction to programming | PGR102 | Passed |
+| Databases | DB1102 | Passed |
+| Digital Technologies | TK1104 | Passed |
 
---Year 3 semester 1-- <br>
+### Year 1, semester 2
+
+| Course | Code | Result |
+|---|---|---|
+| Ethics and community responsibility | ESB1100 | C |
+| Ethics and community responsibility (retake) | ESB1100 | B |
+| Information security | TK2100 | Passed |
+| Object-oriented programming | PGR112 | Passed |
+
+### Year 2, semester 1
+
+| Course | Code | Result |
+|---|---|---|
+| Ethical Hacking | ETH2100 | A |
+| Cyberdefence | CYB2100 | A |
+| Cloud security (Skysikkerhet) | SKY2100 | C (update incoming) |
+
+### Year 2, semester 2
+
+| Course | Code | Result |
+|---|---|---|
+| IT project management | BU5300 | B |
+| Programming in C for Linux | PG3401 | B |
+| Algorithms and Data Structures | PG4200 | C (update incoming) |
+| Algorithms and Data Structures (retake) | PG4200 | A |
+| Python Programming | PGR107 | A |
+
+### Year 3, semester 1
+
+In progress.
 
 Projects
 -
