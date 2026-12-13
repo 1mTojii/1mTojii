@@ -31,6 +31,20 @@
         92% { transform: translate(-9px, 3px); }
         94% { transform: translate(5px, -1px); }
       }
+      .b1 { animation: b1 4s infinite steps(1); }
+      .b2 { animation: b2 4s infinite steps(1); }
+      .b3 { animation: b3 4s infinite steps(1); }
+      .b4 { animation: b4 4s infinite steps(1); }
+      .b5 { animation: b5 4s infinite steps(1); }
+      .loading { animation: loading 4s infinite steps(1); }
+      .secure { animation: secure 4s infinite steps(1); }
+      @keyframes b1 { 0%, 90%, 100% { opacity: 0; } 10% { opacity: 1; } }
+      @keyframes b2 { 0%, 90%, 100% { opacity: 0; } 22% { opacity: 1; } }
+      @keyframes b3 { 0%, 90%, 100% { opacity: 0; } 34% { opacity: 1; } }
+      @keyframes b4 { 0%, 90%, 100% { opacity: 0; } 46% { opacity: 1; } }
+      @keyframes b5 { 0%, 90%, 100% { opacity: 0; } 58% { opacity: 1; } }
+      @keyframes loading { 0%, 90%, 100% { opacity: 1; } 58% { opacity: 0; } }
+      @keyframes secure { 0%, 90%, 100% { opacity: 0; } 58% { opacity: 1; } }
       @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
       @keyframes sweep { 0% { transform: translateY(-40px); } 100% { transform: translateY(360px); } }
     </style>
@@ -47,7 +61,21 @@
 
   <!-- top HUD -->
   <text class="mono hud" x="80" y="52">NODE://1mTojii</text>
-  <text class="mono hud" x="1120" y="52" text-anchor="end">LINK <tspan fill="#00f0ff">▮▮▮▮</tspan><tspan fill="#33364a">▮</tspan>  SECURE</text>
+  <text class="mono hud" x="954" y="52" text-anchor="end">LINK</text>
+  <g>
+    <rect x="966" y="40" width="9" height="14" fill="#33364a"/>
+    <rect class="b1" x="966" y="40" width="9" height="14" fill="#00f0ff"/>
+    <rect x="979" y="40" width="9" height="14" fill="#33364a"/>
+    <rect class="b2" x="979" y="40" width="9" height="14" fill="#00f0ff"/>
+    <rect x="992" y="40" width="9" height="14" fill="#33364a"/>
+    <rect class="b3" x="992" y="40" width="9" height="14" fill="#00f0ff"/>
+    <rect x="1005" y="40" width="9" height="14" fill="#33364a"/>
+    <rect class="b4" x="1005" y="40" width="9" height="14" fill="#00f0ff"/>
+    <rect x="1018" y="40" width="9" height="14" fill="#33364a"/>
+    <rect class="b5" x="1018" y="40" width="9" height="14" fill="#00f0ff"/>
+  </g>
+  <text class="mono hud loading" x="1120" y="52" text-anchor="end">LOADING<tspan class="blink" fill="#00f0ff">_</tspan></text>
+  <text class="mono hud secure" x="1120" y="52" text-anchor="end" style="fill:#00f0ff">SECURE</text>
 
   <!-- glitch title -->
   <g class="mono title" text-anchor="middle">
@@ -58,10 +86,9 @@
 
   <rect x="330" y="214" width="540" height="3" fill="url(#fade)"/>
 
-  <text class="mono sub" x="600" y="252" text-anchor="middle">CYBERSECURITY STUDENT <tspan fill="#ff2e88">//</tspan> RED + BLUE TEAM <tspan fill="#00f0ff">//</tspan> TOOL BUILDER</text>
+  <text class="mono sub" x="600" y="252" text-anchor="middle">CYBERSECURITY STUDENT <tspan fill="#ff2e88">//</tspan> RED + BLUE TEAM</text>
 
   <!-- bottom HUD -->
-  <text class="mono hud" x="80" y="284"><tspan fill="#00f0ff">&gt;</tspan> status: learning, building, breaking (legally)<tspan class="blink" fill="#ff2e88">_</tspan></text>
   <text class="mono hud" x="1120" y="284" text-anchor="end">AIM HIGH. DREAM BIG.</text>
 
   <rect class="sweep" x="0" y="0" width="1200" height="18" fill="#00f0ff" opacity="0.04"/>

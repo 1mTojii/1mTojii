@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="1mTojii - cybersecurity student, red and blue team, tool builder" />
+  <img src="assets/banner.svg" width="100%" alt="1mTojii - cybersecurity student, red and blue team" />
 </p>
 
 <p align="center">
