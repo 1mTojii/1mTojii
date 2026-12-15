@@ -19,6 +19,10 @@ I'm Tojii, a third year cybersecurity student at Kristiania and a student assist
 Everything I put here has tests, a README that explains how it works, and an honest status. If something is unfinished or broke along the way, I say so.
 
 <p align="center">
+  <img src="assets/reaper.svg" width="100%" alt="ASCII art: a fist opens, a grim reaper rises out of the palm, points at you and laughs while popups take over the screen" />
+</p>
+
+<p align="center">
   <img src="assets/scoreboard.svg" width="100%" alt="6 tools built, 48 of 53 LFI payloads confirmed, 0 false positives, A in Ethical Hacking and Cyberdefence" />
 </p>
 
