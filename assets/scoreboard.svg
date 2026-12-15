@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Scoreboard: 6 security tools built, 48 of 53 LFI payloads confirmed, 0 false positives, A in Ethical Hacking and Cyberdefence">
+  <defs>
+    <style>
+      .mono { font-family: 'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace; }
+      .big { font-size: 46px; font-weight: 700; }
+      .lab { font-size: 12.5px; letter-spacing: 1px; fill: #8a8fa3; }
+      .tag { font-size: 11px; letter-spacing: 3px; }
+      .bar { animation: fill 5s infinite ease-out; transform-box: fill-box; transform-origin: left; }
+      .d2 { animation-delay: .25s; } .d3 { animation-delay: .5s; } .d4 { animation-delay: .75s; }
+      @keyframes fill { 0% { transform: scaleX(0); } 35%, 100% { transform: scaleX(1); } }
+      .pulse { animation: pulse 2.4s infinite ease-in-out; }
+      @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+    </style>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#fff" opacity="0.02"/></pattern>
+  </defs>
+  <rect width="1200" height="190" fill="#0a0a12"/>
+
+  <g class="mono">
+    <!-- tile 1 -->
+    <rect x="16" y="14" width="276" height="162" rx="8" fill="#0d0d18" stroke="#ff2e88" stroke-opacity=".55"/>
+    <text class="tag" x="36" y="42" fill="#ff2e88">TOOLS.BUILT</text>
+    <circle class="pulse" cx="270" cy="38" r="4" fill="#ff2e88"/>
+    <text class="big" x="36" y="102" fill="#f4f4fa">6</text>
+    <text class="lab" x="36" y="130">red + blue, open source</text>
+    <rect x="36" y="148" width="236" height="4" fill="#33364a"/>
+    <rect class="bar" x="36" y="148" width="236" height="4" fill="#ff2e88"/>
+
+    <!-- tile 2 -->
+    <rect x="308" y="14" width="276" height="162" rx="8" fill="#0d0d18" stroke="#00f0ff" stroke-opacity=".55"/>
+    <text class="tag" x="328" y="42" fill="#00f0ff">LFIHUNTER.HITS</text>
+    <circle class="pulse" cx="562" cy="38" r="4" fill="#00f0ff"/>
+    <text class="big" x="328" y="102" fill="#f4f4fa">48<tspan fill="#8a8fa3" font-size="28">/53</tspan></text>
+    <text class="lab" x="328" y="130">payloads confirmed</text>
+    <rect x="328" y="148" width="236" height="4" fill="#33364a"/>
+    <rect class="bar d2" x="328" y="148" width="214" height="4" fill="#00f0ff"/>
+
+    <!-- tile 3 -->
+    <rect x="600" y="14" width="276" height="162" rx="8" fill="#0d0d18" stroke="#ff2e88" stroke-opacity=".55"/>
+    <text class="tag" x="620" y="42" fill="#ff2e88">FALSE.POSITIVES</text>
+    <circle class="pulse" cx="854" cy="38" r="4" fill="#ff2e88"/>
+    <text class="big" x="620" y="102" fill="#f4f4fa">0<tspan fill="#8a8fa3" font-size="28">/53</tspan></text>
+    <text class="lab" x="620" y="130">on a safe server</text>
+    <rect x="620" y="148" width="236" height="4" fill="#33364a"/>
+    <rect class="bar d3" x="620" y="148" width="236" height="4" fill="#ff2e88"/>
+
+    <!-- tile 4 -->
+    <rect x="892" y="14" width="292" height="162" rx="8" fill="#0d0d18" stroke="#00f0ff" stroke-opacity=".55"/>
+    <text class="tag" x="912" y="42" fill="#00f0ff">GRADES.TOP</text>
+    <circle class="pulse" cx="1162" cy="38" r="4" fill="#00f0ff"/>
+    <text class="big" x="912" y="102" fill="#f4f4fa">A <tspan fill="#ff2e88">+</tspan> A</text>
+    <text class="lab" x="912" y="130">ethical hacking + cyberdefence</text>
+    <rect x="912" y="148" width="252" height="4" fill="#33364a"/>
+    <rect class="bar d4" x="912" y="148" width="252" height="4" fill="#00f0ff"/>
+  </g>
+  <rect width="1200" height="190" fill="url(#scan)"/></svg>
