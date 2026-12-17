@@ -55,6 +55,8 @@ Everything I put here has tests, a README that explains how it works, and an hon
 
 **SusStringFinder** is a C scanner for strings that give malware and obfuscated scripts away. **headercheck** audits a site's HTTP security headers. And **Tojii's RuleBook** is my own vulnerability notes from CTFs.
 
+**weblogwatch** reads a web server access log and shows who was attacking it, worst IP first. **iocx** pulls IPs, domains, hashes and CVEs out of a threat report and hands them back defanged. **persistcheck** is a read only audit of the places Linux malware hides to survive a reboot.
+
 `PYTHON` `C` `JAVA` `CI ON EVERY PUSH`
 
 </td>
