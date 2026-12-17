@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Scoreboard: 6 security tools built, 48 of 53 LFI payloads confirmed, 0 false positives, A in Ethical Hacking and Cyberdefence">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Scoreboard: 9 security tools built, 48 of 53 LFI payloads confirmed, 0 false positives, A in Ethical Hacking and Cyberdefence">
   <defs>
     <style>
       .mono { font-family: 'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace; }
@@ -20,7 +20,7 @@
     <rect x="16" y="14" width="276" height="162" rx="8" fill="#0d0d18" stroke="#ff2e88" stroke-opacity=".55"/>
     <text class="tag" x="36" y="42" fill="#ff2e88">TOOLS.BUILT</text>
     <circle class="pulse" cx="270" cy="38" r="4" fill="#ff2e88"/>
-    <text class="big" x="36" y="102" fill="#f4f4fa">6</text>
+    <text class="big" x="36" y="102" fill="#f4f4fa">9</text>
     <text class="lab" x="36" y="130">red + blue, open source</text>
     <rect x="36" y="148" width="236" height="4" fill="#33364a"/>
     <rect class="bar" x="36" y="148" width="236" height="4" fill="#ff2e88"/>
