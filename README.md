@@ -23,7 +23,7 @@ Everything I put here has tests, a README that explains how it works, and an hon
 </p>
 
 <p align="center">
-  <img src="assets/scoreboard.svg" width="100%" alt="6 tools built, 48 of 53 LFI payloads confirmed, 0 false positives, A in Ethical Hacking and Cyberdefence" />
+  <img src="assets/scoreboard.svg" width="100%" alt="9 tools built, 48 of 53 LFI payloads confirmed, 0 false positives, A in Ethical Hacking and Cyberdefence" />
 </p>
 
 ## `> ls ./operations`
@@ -37,6 +37,8 @@ Everything I put here has tests, a README that explains how it works, and an hon
 **[RedTeam-tools](https://github.com/1mTojii/RedTeam-tools)**
 
 **lfihunter** is my path traversal fuzzer. It swaps a `FUZZ` marker for curated payloads and only calls something a hit when the real file's signature shows up in the response. It comes with its own deliberately vulnerable server, where it flags 48 of 53 payloads. Against a safe server it flags nothing.
+
+**vibecheck** scans a site I own for the classic vibecoded app mistakes: an exposed .git folder, secrets in the front end, weak JWT secrets, open CORS and more. It only reads, never attacks, and refuses to run until you confirm the target is yours.
 
 **trashnmap** is a tiny TCP scanner in Java. Nmap does it better, but I wanted to know how scanning works under the hood.
 
