@@ -94,8 +94,8 @@ Some bugs I caught in my own stuff, because breaking your own tools is half the 
 </p>
 
 ```text
-offense    LFI and path traversal · port scanning · Kali Linux
-defense    log analysis · brute force detection · HTTP header audits · malware string triage
+offense    LFI and path traversal · web app misconfig scanning · port scanning · Kali Linux
+defense    log analysis · brute force detection · IOC extraction · Linux persistence hunting · HTTP header audits · malware string triage
 ops        Git · GitHub Actions · Ollama · LUKS · WireGuard
 ```
 
